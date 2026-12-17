@@ -1,0 +1,8 @@
+{
+  "name": "FATE ARCHIVE",
+  "description": "A guided, mobile-first completion archive through all 53 Type-Moon and Fate works.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
